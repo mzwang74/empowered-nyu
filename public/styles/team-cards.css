@@ -17,7 +17,7 @@
 .photo-ring {
   position: relative;
   z-index: 2;
-  width: min(72%, 210px);
+  width: min(83%, 242px); /* 15% larger (2026-12-09) */
   aspect-ratio: 1;
   border-radius: 50%;
   overflow: hidden;
@@ -43,7 +43,7 @@
 @media (width <= 600px) {
   .yearbook-section .yearbook-grid { gap: 20px 14px; }
   .yearbook-card .photo-area { padding: 20px 12px 6px; }
-  .photo-ring { width: 74%; box-shadow: 0 0 0 4px var(--paper-strong, #fcf7f1), 0 0 0 5.5px var(--ink); }
+  .photo-ring { width: 85%; box-shadow: 0 0 0 4px var(--paper-strong, #fcf7f1), 0 0 0 5.5px var(--ink); }
   .yearbook-card .card-text { padding: 12px 10px 2px; }
   .yearbook-card .card-socials { padding: 8px 8px 16px; }
 }
