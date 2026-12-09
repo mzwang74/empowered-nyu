@@ -1,0 +1,58 @@
+---
+/**
+ * About page: a slow, endless strip of club photos (src/assets/club/, shown in filename order).
+ * Photos are slightly transparent and turn solid on hover; the strip pauses on hover
+ * and stands still for visitors who ask for reduced motion.
+ * Placeholder photos from the club's Google Site (2026-12-08) until Matt sends final ones.
+ */
+import { getImage } from "astro:assets";
+
+const files = import.meta.glob<{ default: ImageMetadata }>("../assets/club/*.{jpg,jpeg,png,webp}", { eager: true });
+const photos = await Promise.all(
+  Object.keys(files).sort().map(async (k) => {
+    const img = await getImage({ src: files[k].default, height: 640, format: "webp" });
+    const small = await getImage({ src: files[k].default, height: 320, format: "webp" });
+    return { src: small.src, srcset: `${small.src} 1x, ${img.src} 2x`, ratio: files[k].default.width / files[k].default.height };
+  })
+);
+---
+<section class="club-carousel" aria-label="Photos of EmpowerED members">
+  <div class="club-track">
+    {[0, 1].map((copy) => (
+      <div class="club-set" aria-hidden={copy > 0 ? "true" : undefined}>
+        {photos.map((p) => (
+          <img src={p.src} srcset={p.srcset} alt={copy > 0 ? "" : "EmpowerED members together"} loading="lazy" decoding="async"
+            style={`aspect-ratio: ${p.ratio.toFixed(3)}`} />
+        ))}
+      </div>
+    ))}
+  </div>
+</section>
+
+<style>
+  .club-carousel {
+    width: 100vw;
+    margin: 0 calc(50% - 50vw) 72px;
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+            mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+  }
+  .club-track { display: flex; width: max-content; animation: club-scroll 90s linear infinite; }
+  .club-carousel:hover .club-track { animation-play-state: paused; }
+  .club-set { display: flex; gap: 18px; padding-right: 18px; }
+  .club-set img {
+    height: clamp(180px, 24vw, 300px);
+    width: auto;
+    object-fit: cover;
+    border-radius: 14px;
+    border: 1.5px solid var(--ink, #231830);
+    opacity: .82;
+    transition: opacity .35s, transform .35s;
+  }
+  .club-set img:hover { opacity: 1; transform: translateY(-4px); }
+  @keyframes club-scroll { to { transform: translateX(-50%); } }
+  @media (prefers-reduced-motion: reduce) {
+    .club-carousel { overflow-x: auto; }
+    .club-track { animation: none; }
+  }
+</style>
