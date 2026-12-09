@@ -1,0 +1,9 @@
+/* 2026-12-09: footer bookshelf and the CTA paper plane/clouds always animate.
+   Originally the books ran only while the mouse was over the footer, and the plane and
+   clouds paused while it was. Both sit at the bottom of the page, so "always running"
+   means "running whenever they're on screen". Reduced-motion and phone rules still hide them. */
+@media (prefers-reduced-motion: no-preference) {
+  .site-footer .book_item[data-astro-cid-jo6i4kqk],
+  .cta-plane-wrap[data-astro-cid-6a2uyp33],
+  .cta-cloud-item[data-astro-cid-6a2uyp33] { animation-play-state: running !important; }
+}

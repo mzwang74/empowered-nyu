@@ -6,7 +6,7 @@ const { current } = Astro.props;
 const NAV: { label: string; path: string; sections: [string, string][] }[] = [
   { label: "About", path: "about", sections: [["Our Culture", "our-culture"], ["Our Values", "why-organizations-trust-us"], ["Our Challenge", "the-challenge"], ["Our Approach", "our-approach"]] },
   { label: "Services", path: "services", sections: [["What We Offer", "what-we-offer"], ["Our Approach", "our-approach"]] },
-  { label: "Team", path: "team", sections: [["Executive Board", "executive-board"], ["Advising Committee", "advising-committee"], ["Project Managers", "project-managers"], ["Senior Consultants", "senior-consultants"], ["Junior Consultants", "junior-consultants"]] },
+  { label: "Team", path: "team", sections: [] }, // no drop-down (Matt, 2026-12-09)
   { label: "Why Join", path: "why-join", sections: [["The Consultant Program", "the-program"], ["Grow with the Club", "grow-with-the-club"], ["Where Our Alumni Go", "where-alumni-go"]] },
 ];
 const GET_INVOLVED: [string, string][] = [["For Students", "for-students"], ["For Nonprofits", "for-nonprofits"], ["FAQ", "faq"]];
@@ -14,12 +14,14 @@ const GET_INVOLVED: [string, string][] = [["For Students", "for-students"], ["Fo
 <header class="site-header" data-astro-cid-c75fxstf><div class="header-mobile-top" data-astro-cid-c75fxstf><a class="brand" href={u + ""} data-astro-cid-c75fxstf><img class="brand-mark" src={u + "empowered.svg"} alt="EmpowerED logo" width="48" height="20" decoding="async" data-astro-cid-c75fxstf><span class="brand-name" data-astro-cid-c75fxstf>EmpowerED</span></a><button class="mobile-menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation" data-astro-cid-c75fxstf><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="menu-icon" data-astro-cid-c75fxstf><line x1="3" y1="12" x2="21" y2="12" data-astro-cid-c75fxstf></line><line x1="3" y1="6" x2="21" y2="6" data-astro-cid-c75fxstf></line><line x1="3" y1="18" x2="21" y2="18" data-astro-cid-c75fxstf></line></svg><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="close-icon" data-astro-cid-c75fxstf><line x1="18" y1="6" x2="6" y2="18" data-astro-cid-c75fxstf></line><line x1="6" y1="6" x2="18" y2="18" data-astro-cid-c75fxstf></line></svg></button></div><div class="header-nav-wrapper" id="primary-navigation" data-astro-cid-c75fxstf><nav class="main-nav" aria-label="Primary" data-astro-cid-c75fxstf>{NAV.map((item) => (
   <div class="nav-item" data-astro-cid-c75fxstf>
     <a href={u + item.path} aria-current={current === item.path ? "page" : undefined} data-astro-cid-c75fxstf>{item.label}</a>
-    <ul class="nav-dropdown" aria-label={item.label + " sections"} data-astro-cid-c75fxstf>
+    {item.sections.length > 0 && <ul class="nav-dropdown" aria-label={item.label + " sections"} data-astro-cid-c75fxstf>
       {item.sections.map(([label, id]) => <li data-astro-cid-c75fxstf><a href={u + item.path + "#" + id} data-astro-cid-c75fxstf>{label}</a></li>)}
-    </ul>
+    </ul>}
   </div>
 ))}</nav><div class="header-actions" data-astro-cid-c75fxstf><a class="login-link" href={u + "contact"} data-astro-cid-c75fxstf>Contact Us</a><div class="nav-item nav-item-end" data-astro-cid-c75fxstf><a class="primary-button" href={u + "get-involved"} aria-current={current === "get-involved" ? "page" : undefined} data-astro-cid-c75fxstf><span data-astro-cid-c75fxstf>Get Involved</span><span class="nav-button-arrow" aria-hidden="true" data-astro-cid-c75fxstf>→</span></a><ul class="nav-dropdown" aria-label="Get Involved sections" data-astro-cid-c75fxstf>{GET_INVOLVED.map(([label, id]) => <li data-astro-cid-c75fxstf><a href={u + "get-involved#" + id} data-astro-cid-c75fxstf>{label}</a></li>)}</ul></div></div></div></header><style is:global>
   /* drop-downs: open on hover or keyboard focus; hidden in the phone menu */
+  /* header above the page (was z-index 1, same as the hero, so hero text drew over open drop-downs) */
+  header.site-header[data-astro-cid-c75fxstf] { z-index: 60; }
   .site-header .nav-item { position: relative; display: flex; align-items: center; }
   .site-header .nav-dropdown {
     position: absolute; top: 100%; left: 50%; z-index: 50;
