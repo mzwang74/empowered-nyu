@@ -7,7 +7,6 @@
   max-width: none !important;
   animation: logo-marquee 70s linear infinite;
 }
-.logo-strip-container:hover .logo-strip-track { animation-play-state: paused; }
 @keyframes logo-marquee { to { translate: -33.3333% 0; } }  /* three identical strips, so a third is one full loop */
 
 @media (width <= 760px) {

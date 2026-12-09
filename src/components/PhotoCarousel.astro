@@ -1,8 +1,8 @@
 ---
 /**
  * About page: a slow, endless strip of club photos (src/assets/club/, shown in filename order).
- * Photos are slightly transparent and turn solid on hover; the strip pauses on hover
- * and stands still for visitors who ask for reduced motion.
+ * Photos are slightly transparent and turn solid on hover; the strip never pauses,
+ * except for visitors who ask for reduced motion.
  * Placeholder photos from the club's Google Site (2026-12-08) until Matt sends final ones.
  */
 import { getImage } from "astro:assets";
@@ -38,7 +38,6 @@ const photos = await Promise.all(
             mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
   }
   .club-track { display: flex; width: max-content; animation: club-scroll 90s linear infinite; }
-  .club-carousel:hover .club-track { animation-play-state: paused; }
   .club-set { display: flex; gap: 18px; padding-right: 18px; }
   .club-set img {
     height: clamp(180px, 24vw, 300px);
