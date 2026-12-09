@@ -12,7 +12,14 @@
     "year": "Senior",
     "photo": "chloe-kindangen",
     "photoStyle": "object-position: center 40%;",
-    "email": "ck3469@nyu.edu"
+    "email": "ck3469@stern.nyu.edu"
+  },
+  {
+    "name": "Matthew Wang",
+    "role": "Director of Project Management & Experiences",
+    "year": "Senior",
+    "photo": "matthew-wang",
+    "email": "mzw2011@stern.nyu.edu"
   },
   {
     "name": "Manya Bahl",
@@ -20,7 +27,7 @@
     "year": "Junior",
     "photo": "manya-bahl",
     "photoStyle": "object-position: center 40%;",
-    "email": "Mb10012@nyu.edu"
+    "email": "mb10012@nyu.edu"
   },
   {
     "name": "Lily Liang",
@@ -51,14 +58,7 @@
     "year": "Junior",
     "photo": "anthony-lease",
     "photoStyle": "object-position: center 40%;",
-    "email": "ajl9915@nyu.edu"
-  },
-  {
-    "name": "Matthew Wang",
-    "role": "Director of Project Management & Engagement",
-    "year": "Senior",
-    "photo": "matthew-wang",
-    "email": "mzw2011@stern.nyu.edu"
+    "email": "ajl9915@stern.nyu.edu"
   },
   {
     "name": "Aarush Mathur",
@@ -66,7 +66,7 @@
     "year": "Senior",
     "photo": "aarush-mathur",
     "photoStyle": "object-position: center 40%;",
-    "email": "aarushmathur@nyu.edu"
+    "email": "am13736@nyu.edu"
   },
   {
     "name": "Arya Nadella",
@@ -85,10 +85,31 @@
   },
   {
     "name": "Caroline Chan",
-    "role": "Advisor",
+    "role": "Head Advisor",
     "year": "Senior",
     "photo": "caroline-chan",
-    "email": "carolineh.chan8@gmail.com"
+    "email": "chc9857@nyu.edu"
+  },
+  {
+    "name": "Alix Yoon",
+    "role": "Advisor",
+    "year": "Senior",
+    "photo": "alix-yoon",
+    "email": "joowon.yoon@stern.nyu.edu"
+  },
+  {
+    "name": "Prashansa Gour",
+    "role": "Advisor",
+    "year": "Senior",
+    "photo": "prashansa-gour",
+    "email": "pg2578@nyu.edu"
+  },
+  {
+    "name": "Anvita Gurumurthy",
+    "role": "Advisor",
+    "year": "Senior",
+    "photo": "anvita-gurumurthy",
+    "email": "ag9696@stern.nyu.edu"
   },
   {
     "name": "Alina Panteleeva",
@@ -115,19 +136,27 @@
   },
   {
     "name": "Jordan Rodriguez",
-    "role": "Project Manager",
+    "role": "Co-Project Manager",
     "year": "Senior",
     "photo": "jordan-rodriguez",
     "email": "jfr9688@nyu.edu",
     "linkedin": "https://www.linkedin.com/in/jordan-rodriguez-f/"
   },
   {
+    "name": "Jasmine Dominguez",
+    "role": "Co-Project Manager",
+    "year": "Junior",
+    "photo": "jasmine-dominguez",
+    "photoStyle": "object-position: center 40%;",
+    "email": "jd5954@nyu.edu"
+  },
+  {
     "name": "Kareena Israni",
     "role": "Senior Consultant",
-    "year": "Sophomore",
+    "year": "Junior",
     "photo": "kareena-israni",
     "photoStyle": "object-position: center 40%;",
-    "email": "ki2236@nyu.edu",
+    "email": "ki2236@stern.nyu.edu",
     "linkedin": "https://www.linkedin.com/in/kareena-israni/"
   },
   {
@@ -136,14 +165,6 @@
     "year": "Sophomore",
     "photo": "katelynn-wu",
     "email": "kyw2438@stern.nyu.edu"
-  },
-  {
-    "name": "Jasmine Dominguez",
-    "role": "Senior Consultant",
-    "year": "Junior",
-    "photo": "jasmine-dominguez",
-    "photoStyle": "object-position: center 40%;",
-    "email": "jd5954@nyu.edu"
   },
   {
     "name": "Prim Kiatkajitmun",
@@ -158,7 +179,7 @@
     "year": "Sophomore",
     "photo": "anjali-gusani",
     "photoStyle": "object-position: center 40%;",
-    "email": "ang6127@nyu.edu",
+    "email": "ang6127@stern.nyu.edu",
     "linkedin": "https://www.linkedin.com/in/anjaligusani/"
   },
   {
@@ -185,14 +206,6 @@
     "email": "ss19334@nyu.edu"
   },
   {
-    "name": "Lauren Lin",
-    "role": "Senior Consultant",
-    "year": "Sophomore",
-    "photo": "lauren-lin",
-    "photoStyle": "object-position: center 40%;",
-    "email": "lkl6611@nyu.edu"
-  },
-  {
     "name": "Jake Chan",
     "role": "Senior Consultant",
     "year": "Junior",
@@ -206,27 +219,5 @@
     "photo": "reece-huang",
     "photoStyle": "object-position: center 40%;",
     "email": "rh4235@stern.nyu.edu"
-  },
-  {
-    "name": "Saaesha Bhimjiani",
-    "role": "Senior Consultant",
-    "year": "Junior",
-    "photo": "saaesha-bhimjiani",
-    "email": "sb9308@stern.nyu.edu"
-  },
-  {
-    "name": "Jimmy Zhang",
-    "role": "Senior Consultant",
-    "year": "Junior",
-    "photo": "jimmy-zhang",
-    "photoStyle": "object-position: center 40%;",
-    "email": "jimmyzhang@nyu.edu"
-  },
-  {
-    "name": "Alix Yoon",
-    "role": "Senior Consultant",
-    "year": "Junior",
-    "photo": "alix-yoon",
-    "email": "joowon.yoon@stern.nyu.edu"
   }
 ]

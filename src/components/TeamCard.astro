@@ -2,6 +2,7 @@
 /**
  * One member card on the Team page. Data comes from src/data/team.json;
  * photoStyle is optional inline CSS for framing the photo, e.g. "object-position: center 40%;".
+ * If the photo file is missing, the card shows initials until one is added.
  * The photo is src/assets/team/<photo>.webp (any size; Astro makes the 200/400/... versions).
  * data-astro-cid-gsygyv63 attributes are what the team page styles (public/styles/team.css) select on.
  */
@@ -14,12 +15,16 @@ const { member: m, index } = Astro.props;
 const TONES = ["blue", "green", "peach", "pink", "lavender", "mint"];
 const photos = import.meta.glob<{ default: ImageMetadata }>("../assets/team/*.{webp,jpg,jpeg,png}", { eager: true });
 const file = Object.entries(photos).find(([p]) => p.split("/").pop()!.replace(/\.\w+$/, "") === m.photo);
-if (!file) throw new Error(`team.json: no photo src/assets/team/${m.photo}.* for ${m.name}`);
-const original = file[1].default;
-const widths = [...new Set([200, 400, original.width].filter((w) => w <= original.width))];
-const variants = await Promise.all(widths.map((w) => getImage({ src: original, width: w, format: "webp" })));
-const main = variants[widths.indexOf(Math.min(400, original.width))];
-const srcset = variants.map((v, i) => `${v.src} ${widths[i]}w`).join(", ");
+// No photo yet: the card shows the member's initials on its tone colour instead.
+const initials = m.name.split(/\s+/).map((w) => w[0]).join("").slice(0, 2).toUpperCase();
+let main: { src: string } | undefined, srcset = "";
+if (file) {
+  const original = file[1].default;
+  const widths = [...new Set([200, 400, original.width].filter((w) => w <= original.width))];
+  const variants = await Promise.all(widths.map((w) => getImage({ src: original, width: w, format: "webp" })));
+  main = variants[widths.indexOf(Math.min(400, original.width))];
+  srcset = variants.map((v, i) => `${v.src} ${widths[i]}w`).join(", ");
+}
 
 const ICONS = {
   email: `<svg data-astro-cid-gsygyv63 viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path data-astro-cid-gsygyv63 d="M4 6.5h16A1.5 1.5 0 0 1 21.5 8v8a1.5 1.5 0 0 1-1.5 1.5H4A1.5 1.5 0 0 1 2.5 16V8A1.5 1.5 0 0 1 4 6.5Zm0 1.7v.2l8 5.4 8-5.4v-.2H4Zm16 7.6V10.5l-7.5 5.1a.9.9 0 0 1-1 0L4 10.5v5.3h16Z"></path></svg>`,
@@ -34,10 +39,15 @@ const socials = [
 ---
 <article class="yearbook-card chip-animate-target" data-astro-cid-gsygyv63>
   <div class={`photo-area tone-${TONES[index % TONES.length]}`} data-astro-cid-gsygyv63>
-    <img src={main.src} srcset={srcset} alt={m.name} sizes="(max-width: 600px) 50vw, (max-width: 1024px) 50vw, 300px"
-      loading={index < 8 ? "eager" : "lazy"} fetchpriority={index < 4 ? "high" : "auto"}
-      style={m.photoStyle}
-      data-astro-cid-gsygyv63="true" decoding="async" width="400" height="400" class="member-photo">
+    {main ? (
+      <img src={main.src} srcset={srcset} alt={m.name} sizes="(max-width: 600px) 50vw, (max-width: 1024px) 50vw, 300px"
+        loading={index < 8 ? "eager" : "lazy"} fetchpriority={index < 4 ? "high" : "auto"}
+        style={m.photoStyle}
+        data-astro-cid-gsygyv63="true" decoding="async" width="400" height="400" class="member-photo">
+    ) : (
+      <div class="member-photo" role="img" aria-label={m.name} data-astro-cid-gsygyv63
+        style="display:flex;align-items:center;justify-content:center;aspect-ratio:1;font-family:'Instrument Serif',serif;font-size:clamp(2.5rem,8vw,4.5rem);color:rgba(30,40,70,.55)">{initials}</div>
+    )}
   </div>
   <div class="card-content" data-astro-cid-gsygyv63>
     <div class="card-text" data-astro-cid-gsygyv63>
