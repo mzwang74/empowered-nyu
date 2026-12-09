@@ -1,0 +1,40 @@
+/* Get Involved: "The Consultant Program" section (2026-12-08). Content from the club's Google Site. */
+.program-section { margin: 0 0 80px; }
+.program-intro { max-width: 680px; margin: -8px auto 40px; text-align: center; color: var(--ink); font-size: clamp(.95rem, 1.4vw, 1.12rem); line-height: 1.55; }
+
+.program-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 20px; }
+.program-card { grid-column: span 2; position: relative; isolation: isolate; background: var(--white, #fff); border: 1.5px solid var(--ink); border-radius: 12px; padding: 24px 24px 22px; overflow: hidden; transition: transform .3s, box-shadow .3s; }
+.program-card:nth-child(4), .program-card:nth-child(5) { grid-column: span 3; }
+.program-card:after { content: ""; position: absolute; inset: 0; z-index: -1; background: #fff; filter: url(#paper-filter-medium); mix-blend-mode: multiply; opacity: .55; pointer-events: none; }
+.program-card:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px #231830; }
+.program-card h3 { margin: 14px 0 8px; font-family: Instrument Serif, serif; font-size: 1.6rem; font-weight: 400; line-height: 1.05; color: var(--ink); }
+.program-card p { margin: 0; color: var(--muted, #4b4256); font-size: .95rem; line-height: 1.5; }
+.program-dot { display: block; width: 34px; height: 34px; border-radius: 50%; border: 1.5px solid var(--ink); }
+
+.program-subhead { margin: 56px 0 20px; text-align: center; font-family: Instrument Serif, serif; font-size: clamp(1.9rem, 3vw, 2.4rem); font-weight: 400; color: var(--ink); }
+
+.program-path { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; counter-reset: none; }
+.program-path li { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 22px 24px; border: 1.5px dashed var(--ink); border-radius: 12px; }
+.program-path li:not(:last-child):after { content: "→"; position: absolute; right: -17px; top: 50%; translate: 0 -50%; font-size: 1.2rem; color: var(--ink); }
+.path-step { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: var(--ink); color: #fcf7f1; font-size: .85rem; }
+.program-path strong { font-family: Instrument Serif, serif; font-size: 1.45rem; font-weight: 400; color: var(--ink); }
+.program-path li > span:last-child { color: var(--muted, #4b4256); font-size: .92rem; line-height: 1.45; }
+
+.program-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.program-stat { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; padding: 26px 20px; border-top: 1.5px solid var(--ink); }
+.program-stat-num { font-family: Instrument Serif, serif; font-size: clamp(3rem, 5vw, 4.2rem); line-height: 1; color: var(--ink); }
+.program-stat > span:last-child { max-width: 240px; color: var(--muted, #4b4256); font-size: .92rem; line-height: 1.45; }
+.program-footnote { margin: 14px 0 0; text-align: center; font-size: .8rem; color: var(--muted, #4b4256); }
+
+@media (width <= 900px) {
+  .program-grid { grid-template-columns: 1fr 1fr; }
+  .program-card, .program-card:nth-child(4), .program-card:nth-child(5) { grid-column: span 1; }
+  .program-card:nth-child(5) { grid-column: span 2; }
+}
+@media (width <= 640px) {
+  .program-grid, .program-path, .program-stats { grid-template-columns: 1fr; }
+  .program-card:nth-child(5) { grid-column: span 1; }
+  .program-path li:not(:last-child):after { content: "↓"; right: auto; left: 50%; top: auto; bottom: -22px; translate: -50% 0; }
+  .program-path { gap: 28px; }
+}
+@media (hover: none) { .program-card:hover { transform: none; box-shadow: none; } }
