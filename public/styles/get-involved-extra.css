@@ -46,3 +46,5 @@
 .program-cta { display: inline-flex; align-items: center; gap: 10px; padding: 14px 26px; border-radius: 999px; background: #516fa3; color: #fcf7f1; border: 1.5px solid var(--ink); text-decoration: none; font-size: 1.05rem; transition: transform .2s, box-shadow .2s; }
 .program-cta:hover { transform: translate(-2px, -2px); box-shadow: 4px 4px #231830; }
 [id] { scroll-margin-top: 24px; }
+.apply-status { width: fit-content; max-width: 100%; box-sizing: border-box; margin: -28px auto 28px; padding: 10px 18px; border: 1.5px dashed var(--ink); border-radius: 999px; text-align: center; font-size: .95rem; color: var(--ink); background: #fcf7f1; }
+@media (width <= 640px) { .apply-status { border-radius: 14px; margin-top: -16px; } }

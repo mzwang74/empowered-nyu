@@ -23,3 +23,10 @@
 @media (prefers-reduced-motion: reduce) {
   .logo-strip-container .logo-strip-track { animation: none; }
 }
+
+/* three stats after dropping "100+ hours" (2026-12-08) */
+.impact-section .impact-grid, #our-impact .impact-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (width <= 1024px) {
+  #our-impact .impact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #our-impact .impact-grid > :last-child { grid-column: 1 / -1; }
+}
