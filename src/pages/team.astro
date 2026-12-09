@@ -1,0 +1,12 @@
+---
+import { u } from "../lib/paths";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import CallToAction from "../components/CallToAction.astro";
+import TeamCard from "../components/TeamCard.astro";
+import team from "../data/team.json";
+---
+<BaseLayout title={'Our Team - EmpowerED'} styles={['footer', 'calltoaction', 'team']} scripts={['team.astro_astro_type_script_index_0_lang.DqVO5mcq.js']}>
+<main class="page-shell" id="top" data-astro-cid-gsygyv63><div class="ambient ambient-a" data-astro-cid-gsygyv63></div><div class="ambient ambient-b" data-astro-cid-gsygyv63></div><div class="ambient ambient-c" data-astro-cid-gsygyv63></div><Header current="team" /><section class="hero-section" data-astro-cid-gsygyv63><div class="hero-copy" data-astro-cid-gsygyv63><h1 class="hero-reveal hero-reveal-title" data-astro-cid-gsygyv63>Our <span id="hero-highlight" data-astro-cid-gsygyv63>Team</span></h1><p class="hero-reveal hero-reveal-subtitle" data-astro-cid-gsygyv63>We're a group of passionate students at NYU<br data-astro-cid-gsygyv63>united by a commitment to educational equity<br data-astro-cid-gsygyv63>and real-world impact.</p></div></section><section class="section-block yearbook-section" id="team-roster" data-astro-cid-gsygyv63><div class="yearbook-grid chip-animate-container" data-astro-cid-gsygyv63>{team.map((member, index) => <TeamCard member={member} index={index} />)}</div></section><CallToAction /><Footer /></main>
+</BaseLayout>

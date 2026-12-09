@@ -1,0 +1,54 @@
+---
+/**
+ * One member card on the Team page. Data comes from src/data/team.json;
+ * photoStyle is optional inline CSS for framing the photo, e.g. "object-position: center 40%;".
+ * The photo is src/assets/team/<photo>.webp (any size; Astro makes the 200/400/... versions).
+ * data-astro-cid-gsygyv63 attributes are what the team page styles (public/styles/team.css) select on.
+ */
+import { getImage } from "astro:assets";
+
+interface Member { name: string; role: string; year: string; photo: string; photoStyle?: string; email?: string; phone?: string; linkedin?: string }
+interface Props { member: Member; index: number }
+const { member: m, index } = Astro.props;
+
+const TONES = ["blue", "green", "peach", "pink", "lavender", "mint"];
+const photos = import.meta.glob<{ default: ImageMetadata }>("../assets/team/*.{webp,jpg,jpeg,png}", { eager: true });
+const file = Object.entries(photos).find(([p]) => p.split("/").pop()!.replace(/\.\w+$/, "") === m.photo);
+if (!file) throw new Error(`team.json: no photo src/assets/team/${m.photo}.* for ${m.name}`);
+const original = file[1].default;
+const widths = [...new Set([200, 400, original.width].filter((w) => w <= original.width))];
+const variants = await Promise.all(widths.map((w) => getImage({ src: original, width: w, format: "webp" })));
+const main = variants[widths.indexOf(Math.min(400, original.width))];
+const srcset = variants.map((v, i) => `${v.src} ${widths[i]}w`).join(", ");
+
+const ICONS = {
+  email: `<svg data-astro-cid-gsygyv63 viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path data-astro-cid-gsygyv63 d="M4 6.5h16A1.5 1.5 0 0 1 21.5 8v8a1.5 1.5 0 0 1-1.5 1.5H4A1.5 1.5 0 0 1 2.5 16V8A1.5 1.5 0 0 1 4 6.5Zm0 1.7v.2l8 5.4 8-5.4v-.2H4Zm16 7.6V10.5l-7.5 5.1a.9.9 0 0 1-1 0L4 10.5v5.3h16Z"></path></svg>`,
+  phone: `<svg data-astro-cid-gsygyv63 viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path data-astro-cid-gsygyv63 d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24 11.36 11.36 0 0 0 3.56.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.36 11.36 0 0 0 .57 3.56 1 1 0 0 1-.25 1.01l-2.2 2.22Z"></path></svg>`,
+  linkedin: `<svg data-astro-cid-gsygyv63 viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path data-astro-cid-gsygyv63 d="M6.4 8.3a1.8 1.8 0 1 1 0-3.6 1.8 1.8 0 0 1 0 3.6ZM4.9 19.5V9.9h3v9.6h-3ZM10.1 19.5V9.9H13v1.3h.1c.4-.8 1.4-1.6 2.9-1.6 3.1 0 3.7 2 3.7 4.7v5.2h-3v-4.6c0-1.1 0-2.5-1.5-2.5s-1.7 1.2-1.7 2.4v4.7h-3.4Z"></path></svg>`,
+};
+const socials = [
+  m.email && { label: "Email", href: `mailto:${m.email}`, icon: ICONS.email },
+  m.linkedin && { label: "LinkedIn", href: m.linkedin, icon: ICONS.linkedin, external: true },
+  m.phone && { label: "Phone", href: `tel:${m.phone}`, icon: ICONS.phone },
+].filter(Boolean) as { label: string; href: string; icon: string; external?: boolean }[];
+---
+<article class="yearbook-card chip-animate-target" data-astro-cid-gsygyv63>
+  <div class={`photo-area tone-${TONES[index % TONES.length]}`} data-astro-cid-gsygyv63>
+    <img src={main.src} srcset={srcset} alt={m.name} sizes="(max-width: 600px) 50vw, (max-width: 1024px) 50vw, 300px"
+      loading={index < 8 ? "eager" : "lazy"} fetchpriority={index < 4 ? "high" : "auto"}
+      style={m.photoStyle}
+      data-astro-cid-gsygyv63="true" decoding="async" width="400" height="400" class="member-photo">
+  </div>
+  <div class="card-content" data-astro-cid-gsygyv63>
+    <div class="card-text" data-astro-cid-gsygyv63>
+      <p class="card-role" data-astro-cid-gsygyv63>{m.role}</p>
+      <h3 class="card-name" data-astro-cid-gsygyv63>{m.name}</h3>
+      <p class="card-desc" data-astro-cid-gsygyv63>{m.year}</p>
+    </div>
+    <div class="card-socials" data-astro-cid-gsygyv63>
+      {socials.map((s) => (
+        <a href={s.href} target={s.external ? "_blank" : undefined} rel={s.external ? "noopener noreferrer" : undefined} aria-label={s.label} class="outline-button icon-btn" data-astro-cid-gsygyv63 set:html={s.icon} />
+      ))}
+    </div>
+  </div>
+</article>

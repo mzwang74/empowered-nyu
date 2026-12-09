@@ -1,0 +1,23 @@
+---
+import { u } from "../lib/paths";
+interface Props { title: string; styles: string[]; scripts?: string[] }
+const { title, styles, scripts = [] } = Astro.props;
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#fcf7f1">
+<title>{title}</title>
+<link rel="icon" type="image/svg+xml" href={u + "empowered.svg"}>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><!-- Single request: Caveat (hand), DM Sans (narrowed weights), Instrument*, Kalam --><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Kalam:wght@300;400;700&display=swap" rel="stylesheet">
+<slot name="head" />
+{styles.map((s) => <link rel="stylesheet" href={u + "styles/" + s + ".css"} />)}
+</head>
+<body>
+<div id="paper-shader-container" style="position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: 0; transition: opacity 0.8s ease-in-out;"></div><svg style="position: absolute; width: 0; height: 0; overflow: hidden;" aria-hidden="true"><filter id="paper-filter" x="0%" y="0%" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" result="noise"></feTurbulence><feDiffuseLighting in="noise" lighting-color="#fff" surfaceScale="1.65" result="light"><feDistantLight azimuth="45" elevation="60"></feDistantLight></feDiffuseLighting><feBlend mode="multiply" in="SourceGraphic" in2="light"></feBlend></filter><filter id="paper-filter-medium" x="0%" y="0%" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.044" numOctaves="3" result="noise"></feTurbulence><feDiffuseLighting in="noise" lighting-color="#fff" surfaceScale="1.95" result="light"><feDistantLight azimuth="45" elevation="60"></feDistantLight></feDiffuseLighting><feBlend mode="multiply" in="SourceGraphic" in2="light"></feBlend></filter></svg>
+<slot />
+{scripts.map((s) => <script is:inline type="module" src={u + "legacy/" + s}></script>)}
+<script is:inline type="module" src={u + "legacy/BaseLayout.astro_astro_type_script_index_0_lang.BRusSXw0.js"}></script>
+<script is:inline type="module">document.addEventListener(`DOMContentLoaded`,()=>{let e=window.matchMedia(`(max-width: 640px)`),t=window.matchMedia(`(max-width: 760px), (hover: none), (pointer: coarse)`),n=e=>{e.querySelectorAll(`.chip-animate-target`).forEach(e=>{e.classList.add(`chip-animated`)})};if(t.matches){document.querySelectorAll(`.chip-animate-container`).forEach(n);return}let r=new IntersectionObserver(t=>{t.forEach(t=>{t.isIntersecting&&(t.target.querySelectorAll(`.chip-animate-target`).forEach((t,n)=>{let r=e.matches?Math.min(n*55,660):n*120;setTimeout(()=>{t.classList.add(`chip-animated`)},r)}),r.unobserve(t.target))})},{threshold:.01});document.querySelectorAll(`.chip-animate-container`).forEach(e=>{r.observe(e)})});</script>
+</body>
+</html>

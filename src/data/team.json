@@ -1,0 +1,232 @@
+[
+  {
+    "name": "Alex Li",
+    "role": "Co-President",
+    "year": "Junior",
+    "photo": "alex-li",
+    "email": "alexli@stern.nyu.edu"
+  },
+  {
+    "name": "Chloe Kindangen",
+    "role": "Co-President",
+    "year": "Senior",
+    "photo": "chloe-kindangen",
+    "photoStyle": "object-position: center 40%;",
+    "email": "ck3469@nyu.edu"
+  },
+  {
+    "name": "Manya Bahl",
+    "role": "Director of Outreach",
+    "year": "Junior",
+    "photo": "manya-bahl",
+    "photoStyle": "object-position: center 40%;",
+    "email": "Mb10012@nyu.edu"
+  },
+  {
+    "name": "Lily Liang",
+    "role": "Director of Alumni & Partnerships",
+    "year": "Junior",
+    "photo": "lily-liang",
+    "email": "jl15890@stern.nyu.edu"
+  },
+  {
+    "name": "Joaquin Lopez",
+    "role": "Director of Alumni & Partnerships",
+    "year": "Senior",
+    "photo": "joaquin-lopez",
+    "photoStyle": "object-position: center 35%; transform-origin: center 40%; transform: translateY(3%) scale(1.75);",
+    "email": "jal9587@nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/joaquin-lopez-331323234/"
+  },
+  {
+    "name": "David Zhang",
+    "role": "Director of Professional Development",
+    "year": "Junior",
+    "photo": "david-zhang",
+    "email": "dmz8267@nyu.edu"
+  },
+  {
+    "name": "Anthony Lease",
+    "role": "Director of Professional Development",
+    "year": "Junior",
+    "photo": "anthony-lease",
+    "photoStyle": "object-position: center 40%;",
+    "email": "ajl9915@nyu.edu"
+  },
+  {
+    "name": "Matthew Wang",
+    "role": "Director of Project Management & Engagement",
+    "year": "Senior",
+    "photo": "matthew-wang",
+    "email": "mzw2011@stern.nyu.edu"
+  },
+  {
+    "name": "Aarush Mathur",
+    "role": "Director of Recruitment",
+    "year": "Senior",
+    "photo": "aarush-mathur",
+    "photoStyle": "object-position: center 40%;",
+    "email": "aarushmathur@nyu.edu"
+  },
+  {
+    "name": "Arya Nadella",
+    "role": "Director of Recruitment",
+    "year": "Senior",
+    "photo": "arya-nadella",
+    "email": "an4057@nyu.edu"
+  },
+  {
+    "name": "Colin Chow",
+    "role": "Director of Media",
+    "year": "Sophomore",
+    "photo": "colin-chow",
+    "photoStyle": "object-position: center 40%;",
+    "email": "cc9150@nyu.edu"
+  },
+  {
+    "name": "Caroline Chan",
+    "role": "Advisor",
+    "year": "Senior",
+    "photo": "caroline-chan",
+    "email": "carolineh.chan8@gmail.com"
+  },
+  {
+    "name": "Alina Panteleeva",
+    "role": "Project Manager",
+    "year": "Senior",
+    "photo": "alina-panteleeva",
+    "photoStyle": "object-position: center 40%;",
+    "email": "ap8383@nyu.edu"
+  },
+  {
+    "name": "Sheng Huang",
+    "role": "Project Manager",
+    "year": "Junior",
+    "photo": "sheng-huang",
+    "email": "sh8099@stern.nyu.edu"
+  },
+  {
+    "name": "Nicole Zhao",
+    "role": "Project Manager",
+    "year": "Junior",
+    "photo": "nicole-zhao",
+    "photoStyle": "object-position: center 40%;",
+    "email": "nz2408@nyu.edu"
+  },
+  {
+    "name": "Jordan Rodriguez",
+    "role": "Project Manager",
+    "year": "Senior",
+    "photo": "jordan-rodriguez",
+    "email": "jfr9688@nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/jordan-rodriguez-f/"
+  },
+  {
+    "name": "Kareena Israni",
+    "role": "Senior Consultant",
+    "year": "Sophomore",
+    "photo": "kareena-israni",
+    "photoStyle": "object-position: center 40%;",
+    "email": "ki2236@nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/kareena-israni/"
+  },
+  {
+    "name": "Katelynn Wu",
+    "role": "Senior Consultant",
+    "year": "Sophomore",
+    "photo": "katelynn-wu",
+    "email": "kyw2438@stern.nyu.edu"
+  },
+  {
+    "name": "Jasmine Dominguez",
+    "role": "Senior Consultant",
+    "year": "Junior",
+    "photo": "jasmine-dominguez",
+    "photoStyle": "object-position: center 40%;",
+    "email": "jd5954@nyu.edu"
+  },
+  {
+    "name": "Prim Kiatkajitmun",
+    "role": "Senior Consultant",
+    "year": "Junior",
+    "photo": "prim-kiatkajitmun",
+    "email": "pk2881@stern.nyu.edu"
+  },
+  {
+    "name": "Anjali Gusani",
+    "role": "Senior Consultant",
+    "year": "Sophomore",
+    "photo": "anjali-gusani",
+    "photoStyle": "object-position: center 40%;",
+    "email": "ang6127@nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/anjaligusani/"
+  },
+  {
+    "name": "Aaryan Kumar",
+    "role": "Senior Consultant",
+    "year": "Junior",
+    "photo": "aaryan-kumar",
+    "email": "ask9328@stern.nyu.edu"
+  },
+  {
+    "name": "Joseph Vadakkan",
+    "role": "Senior Consultant",
+    "year": "Sophomore",
+    "photo": "joseph-vadakkan",
+    "photoStyle": "object-position: center 40%;",
+    "email": "jsv8944@nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/joseph-vadakkan-b13236310/"
+  },
+  {
+    "name": "Serena Shao",
+    "role": "Senior Consultant",
+    "year": "Junior",
+    "photo": "serena-shao",
+    "email": "ss19334@nyu.edu"
+  },
+  {
+    "name": "Lauren Lin",
+    "role": "Senior Consultant",
+    "year": "Sophomore",
+    "photo": "lauren-lin",
+    "photoStyle": "object-position: center 40%;",
+    "email": "lkl6611@nyu.edu"
+  },
+  {
+    "name": "Jake Chan",
+    "role": "Senior Consultant",
+    "year": "Junior",
+    "photo": "jake-chan",
+    "email": "jc13309@nyu.edu"
+  },
+  {
+    "name": "Reece Huang",
+    "role": "Senior Consultant",
+    "year": "Sophomore",
+    "photo": "reece-huang",
+    "photoStyle": "object-position: center 40%;",
+    "email": "rh4235@stern.nyu.edu"
+  },
+  {
+    "name": "Saaesha Bhimjiani",
+    "role": "Senior Consultant",
+    "year": "Junior",
+    "photo": "saaesha-bhimjiani",
+    "email": "sb9308@stern.nyu.edu"
+  },
+  {
+    "name": "Jimmy Zhang",
+    "role": "Senior Consultant",
+    "year": "Junior",
+    "photo": "jimmy-zhang",
+    "photoStyle": "object-position: center 40%;",
+    "email": "jimmyzhang@nyu.edu"
+  },
+  {
+    "name": "Alix Yoon",
+    "role": "Senior Consultant",
+    "year": "Junior",
+    "photo": "alix-yoon",
+    "email": "joowon.yoon@stern.nyu.edu"
+  }
+]
