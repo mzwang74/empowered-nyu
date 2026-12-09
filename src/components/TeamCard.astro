@@ -39,6 +39,7 @@ const socials = [
 ---
 <article class="yearbook-card chip-animate-target" data-astro-cid-gsygyv63>
   <div class={`photo-area tone-${TONES[index % TONES.length]}`} data-astro-cid-gsygyv63>
+    <div class="photo-ring">
     {main ? (
       <img src={main.src} srcset={srcset} alt={m.name} sizes="(max-width: 600px) 50vw, (max-width: 1024px) 50vw, 300px"
         loading={index < 8 ? "eager" : "lazy"} fetchpriority={index < 4 ? "high" : "auto"}
@@ -46,8 +47,9 @@ const socials = [
         data-astro-cid-gsygyv63="true" decoding="async" width="400" height="400" class="member-photo">
     ) : (
       <div class="member-photo" role="img" aria-label={m.name} data-astro-cid-gsygyv63
-        style="display:flex;align-items:center;justify-content:center;aspect-ratio:1;font-family:'Instrument Serif',serif;font-size:clamp(2.5rem,8vw,4.5rem);color:rgba(30,40,70,.55)">{initials}</div>
+        style="display:flex;align-items:center;justify-content:center;font-family:'Instrument Serif',serif;font-size:clamp(2.5rem,8vw,4.5rem);color:rgba(30,40,70,.55)">{initials}</div>
     )}
+    </div>
   </div>
   <div class="card-content" data-astro-cid-gsygyv63>
     <div class="card-text" data-astro-cid-gsygyv63>
