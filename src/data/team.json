@@ -1,140 +1,167 @@
 [
   {
+    "group": "Executive Board",
     "name": "Alex Li",
     "role": "Co-President",
     "year": "Junior",
     "photo": "alex-li",
-    "email": "alexli@stern.nyu.edu"
+    "email": "alexli@stern.nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/alexli254/"
   },
   {
+    "group": "Executive Board",
     "name": "Chloe Kindangen",
     "role": "Co-President",
     "year": "Senior",
     "photo": "chloe-kindangen",
-    "photoStyle": "object-position: center 40%;",
-    "email": "ck3469@stern.nyu.edu"
+    "email": "ck3469@stern.nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/chloekindangen/"
   },
   {
+    "group": "Executive Board",
     "name": "Matthew Wang",
     "role": "Director of Project Management & Experiences",
     "year": "Senior",
     "photo": "matthew-wang",
-    "email": "mzw2011@stern.nyu.edu"
+    "email": "mzw2011@stern.nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/mzwang7405/"
   },
   {
+    "group": "Executive Board",
     "name": "Manya Bahl",
     "role": "Director of Outreach",
     "year": "Junior",
     "photo": "manya-bahl",
-    "photoStyle": "object-position: center 40%;",
-    "email": "mb10012@nyu.edu"
+    "email": "mb10012@nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/manya-bahl-262b42234/"
   },
   {
+    "group": "Executive Board",
     "name": "Lily Liang",
     "role": "Director of Alumni & Partnerships",
     "year": "Junior",
     "photo": "lily-liang",
-    "email": "jl15890@stern.nyu.edu"
+    "email": "jl15890@stern.nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/lily-liang1109/"
   },
   {
+    "group": "Executive Board",
     "name": "Joaquin Lopez",
     "role": "Director of Alumni & Partnerships",
     "year": "Senior",
     "photo": "joaquin-lopez",
-    "photoStyle": "object-position: center 35%; transform-origin: center 40%; transform: translateY(3%) scale(1.75);",
     "email": "jal9587@nyu.edu",
-    "linkedin": "https://www.linkedin.com/in/joaquin-lopez-331323234/"
+    "linkedin": "https://www.linkedin.com/in/joaquin-lopez07/"
   },
   {
+    "group": "Executive Board",
     "name": "David Zhang",
     "role": "Director of Professional Development",
     "year": "Junior",
     "photo": "david-zhang",
-    "email": "dmz8267@nyu.edu"
+    "email": "dmz8267@nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/david-zhang-183740273/"
   },
   {
+    "group": "Executive Board",
     "name": "Anthony Lease",
     "role": "Director of Professional Development",
     "year": "Junior",
     "photo": "anthony-lease",
-    "photoStyle": "object-position: center 40%;",
-    "email": "ajl9915@stern.nyu.edu"
+    "email": "ajl9915@stern.nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/anthony-lease/"
   },
   {
-    "name": "Aarush Mathur",
-    "role": "Director of Recruitment",
-    "year": "Senior",
-    "photo": "aarush-mathur",
-    "photoStyle": "object-position: center 40%;",
-    "email": "am13736@nyu.edu"
-  },
-  {
+    "group": "Executive Board",
     "name": "Arya Nadella",
     "role": "Director of Recruitment",
     "year": "Senior",
     "photo": "arya-nadella",
-    "email": "an4057@nyu.edu"
+    "email": "an4057@nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/arya-nadella-3a4b33230/"
   },
   {
+    "group": "Executive Board",
+    "name": "Aarush Mathur",
+    "role": "Director of Recruitment",
+    "year": "Senior",
+    "photo": "aarush-mathur",
+    "email": "am13736@nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/aarushmathur/"
+  },
+  {
+    "group": "Executive Board",
     "name": "Colin Chow",
     "role": "Director of Media",
     "year": "Sophomore",
     "photo": "colin-chow",
-    "photoStyle": "object-position: center 40%;",
     "email": "cc9150@nyu.edu"
   },
   {
+    "group": "Advising Committee",
     "name": "Caroline Chan",
-    "role": "Head Advisor",
+    "role": "Head of Advising Committee",
     "year": "Senior",
     "photo": "caroline-chan",
-    "email": "chc9857@nyu.edu"
+    "email": "chc9857@nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/caroline-chan-a98297234/"
   },
   {
+    "group": "Advising Committee",
     "name": "Alix Yoon",
-    "role": "Advisor",
+    "role": "Senior Advisor",
     "year": "Senior",
     "photo": "alix-yoon",
-    "email": "joowon.yoon@stern.nyu.edu"
+    "email": "joowon.yoon@stern.nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/jy72/"
   },
   {
+    "group": "Advising Committee",
     "name": "Prashansa Gour",
-    "role": "Advisor",
+    "role": "Senior Advisor",
     "year": "Senior",
     "photo": "prashansa-gour",
-    "email": "pg2578@nyu.edu"
+    "email": "pg2578@nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/prashansa-gour-b8166129a/"
   },
   {
+    "group": "Advising Committee",
     "name": "Anvita Gurumurthy",
-    "role": "Advisor",
+    "role": "Senior Advisor",
     "year": "Senior",
     "photo": "anvita-gurumurthy",
-    "email": "ag9696@stern.nyu.edu"
+    "email": "ag9696@stern.nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/anvita-gurumurthy/"
   },
   {
+    "group": "Project Managers",
     "name": "Alina Panteleeva",
     "role": "Project Manager",
     "year": "Senior",
     "photo": "alina-panteleeva",
-    "photoStyle": "object-position: center 40%;",
-    "email": "ap8383@nyu.edu"
+    "email": "ap8383@nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/alina-panteleeva/"
   },
   {
+    "group": "Project Managers",
     "name": "Sheng Huang",
     "role": "Project Manager",
     "year": "Junior",
     "photo": "sheng-huang",
-    "email": "sh8099@stern.nyu.edu"
+    "email": "sh8099@stern.nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/sheng-huang-a42a06217/"
   },
   {
+    "group": "Project Managers",
     "name": "Nicole Zhao",
     "role": "Project Manager",
     "year": "Junior",
     "photo": "nicole-zhao",
-    "photoStyle": "object-position: center 40%;",
-    "email": "nz2408@nyu.edu"
+    "email": "nz2408@nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/zhaonicole1/"
   },
   {
+    "group": "Project Managers",
     "name": "Jordan Rodriguez",
     "role": "Co-Project Manager",
     "year": "Senior",
@@ -143,81 +170,165 @@
     "linkedin": "https://www.linkedin.com/in/jordan-rodriguez-f/"
   },
   {
+    "group": "Project Managers",
     "name": "Jasmine Dominguez",
     "role": "Co-Project Manager",
     "year": "Junior",
     "photo": "jasmine-dominguez",
-    "photoStyle": "object-position: center 40%;",
-    "email": "jd5954@nyu.edu"
+    "email": "jd5954@nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/jasmine-dominguez-nyu/"
   },
   {
+    "group": "Senior Consultants",
     "name": "Kareena Israni",
     "role": "Senior Consultant",
     "year": "Junior",
     "photo": "kareena-israni",
-    "photoStyle": "object-position: center 40%;",
     "email": "ki2236@stern.nyu.edu",
     "linkedin": "https://www.linkedin.com/in/kareena-israni/"
   },
   {
+    "group": "Senior Consultants",
     "name": "Katelynn Wu",
     "role": "Senior Consultant",
     "year": "Sophomore",
     "photo": "katelynn-wu",
-    "email": "kyw2438@stern.nyu.edu"
+    "email": "kyw2438@stern.nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/katelynn-wu-721a33300/"
   },
   {
+    "group": "Senior Consultants",
     "name": "Prim Kiatkajitmun",
     "role": "Senior Consultant",
     "year": "Junior",
     "photo": "prim-kiatkajitmun",
-    "email": "pk2881@stern.nyu.edu"
+    "email": "pk2881@stern.nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/kiatkajitmun/"
   },
   {
+    "group": "Senior Consultants",
     "name": "Anjali Gusani",
     "role": "Senior Consultant",
     "year": "Sophomore",
     "photo": "anjali-gusani",
-    "photoStyle": "object-position: center 40%;",
     "email": "ang6127@stern.nyu.edu",
     "linkedin": "https://www.linkedin.com/in/anjaligusani/"
   },
   {
+    "group": "Senior Consultants",
     "name": "Aaryan Kumar",
     "role": "Senior Consultant",
     "year": "Junior",
     "photo": "aaryan-kumar",
-    "email": "ask9328@stern.nyu.edu"
+    "email": "ask9328@stern.nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/aaryan-kumar-/"
   },
   {
+    "group": "Senior Consultants",
     "name": "Joseph Vadakkan",
     "role": "Senior Consultant",
     "year": "Sophomore",
     "photo": "joseph-vadakkan",
-    "photoStyle": "object-position: center 40%;",
     "email": "jsv8944@nyu.edu",
-    "linkedin": "https://www.linkedin.com/in/joseph-vadakkan-b13236310/"
+    "linkedin": "https://www.linkedin.com/in/joseph-vadakkan/"
   },
   {
+    "group": "Senior Consultants",
     "name": "Serena Shao",
     "role": "Senior Consultant",
     "year": "Junior",
     "photo": "serena-shao",
-    "email": "ss19334@nyu.edu"
+    "email": "ss19334@nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/serena-shao/"
   },
   {
+    "group": "Senior Consultants",
     "name": "Jake Chan",
     "role": "Senior Consultant",
     "year": "Junior",
     "photo": "jake-chan",
-    "email": "jc13309@nyu.edu"
+    "email": "jc13309@nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/jake-chan-54461b249/"
   },
   {
+    "group": "Senior Consultants",
     "name": "Reece Huang",
     "role": "Senior Consultant",
     "year": "Sophomore",
     "photo": "reece-huang",
-    "photoStyle": "object-position: center 40%;",
-    "email": "rh4235@stern.nyu.edu"
+    "email": "rh4235@stern.nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/reecehuang/"
+  },
+  {
+    "group": "Junior Consultants",
+    "name": "Catherine Xue",
+    "role": "Junior Consultant",
+    "year": "Junior",
+    "photo": "catherine-xue",
+    "email": "cx2361@stern.nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/catherinexue/"
+  },
+  {
+    "group": "Junior Consultants",
+    "name": "Siyona Kathuria",
+    "role": "Junior Consultant",
+    "year": "Sophomore",
+    "photo": "siyona-kathuria",
+    "email": "sk12379@nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/siyona-kathuria-b033042b2/"
+  },
+  {
+    "group": "Junior Consultants",
+    "name": "Kylie Osborne",
+    "role": "Junior Consultant",
+    "year": "Sophomore",
+    "photo": "kylie-osborne",
+    "email": "kgo9045@stern.nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/kylieosborne/"
+  },
+  {
+    "group": "Junior Consultants",
+    "name": "Ari Kang",
+    "role": "Junior Consultant",
+    "year": "Sophomore",
+    "photo": "ari-kang",
+    "email": "ak12435@stern.nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/ari-kang/"
+  },
+  {
+    "group": "Junior Consultants",
+    "name": "Joline Chen",
+    "role": "Junior Consultant",
+    "year": "Junior",
+    "photo": "joline-chen",
+    "email": "jc12791@nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/joline-chen-756615287/"
+  },
+  {
+    "group": "Junior Consultants",
+    "name": "Alex Reifel",
+    "role": "Junior Consultant",
+    "year": "Junior",
+    "photo": "alex-reifel",
+    "email": "ahr9600@nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/alexander-reifel/"
+  },
+  {
+    "group": "Junior Consultants",
+    "name": "Sarah Zhang",
+    "role": "Junior Consultant",
+    "year": "Sophomore",
+    "photo": "sarah-zhang",
+    "email": "sarahzhang@stern.nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/-sarah-zhang/"
+  },
+  {
+    "group": "Junior Consultants",
+    "name": "Nayana Balgobind",
+    "role": "Junior Consultant",
+    "year": "Junior",
+    "photo": "nayana-balgobind",
+    "email": "nlb8038@nyu.edu",
+    "linkedin": "https://www.linkedin.com/in/nayana-balgobind-807549338/"
   }
 ]

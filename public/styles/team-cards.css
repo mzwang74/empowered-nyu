@@ -1,23 +1,18 @@
 /* Team page card layout (2026-12-08), modelled on a "meet the executive board" style:
-   round headshot outlined in the card's tone colour, centred name and role, more space.
+   round headshot in a thin double ink outline, centred name and role, more space.
    Loads after team.css and overrides the original full-bleed photo layout. */
 
 .yearbook-section .yearbook-grid { gap: 40px 32px; }
 
-/* photo: no full-bleed colour block; the tone becomes a ring around a round headshot */
+/* photo: no full-bleed colour block; a round headshot centred in the card */
 .yearbook-card .photo-area {
   aspect-ratio: auto;
   background: transparent;
   border-bottom: 0;
   align-items: center;
+  box-sizing: border-box; /* width:100% + padding was pushing the photo 24px right of centre */
   padding: 32px 24px 12px;
 }
-.photo-area.tone-blue     { --tone: #c9d9f4; }
-.photo-area.tone-green    { --tone: #a8c4ab; }
-.photo-area.tone-peach    { --tone: #f0d89c; }
-.photo-area.tone-pink     { --tone: #e5a89f; }
-.photo-area.tone-lavender { --tone: #516fa3; }
-.photo-area.tone-mint     { --tone: #e4fdf4; }
 
 .photo-ring {
   position: relative;
@@ -26,12 +21,13 @@
   aspect-ratio: 1;
   border-radius: 50%;
   overflow: hidden;
-  border: 1px solid var(--ink);
-  background: var(--tone, #c9d9f4);
-  box-shadow: 0 0 0 7px var(--tone, #c9d9f4), 0 0 0 8px var(--ink);
+  /* neutral double outline: ink line, paper gap, ink line (replaces the coloured tone ring) */
+  border: 1.5px solid var(--ink);
+  background: var(--paper-strong, #fcf7f1);
+  box-shadow: 0 0 0 6px var(--paper-strong, #fcf7f1), 0 0 0 7.5px var(--ink);
   transition: box-shadow .3s;
 }
-.yearbook-card:hover .photo-ring { box-shadow: 0 0 0 9px var(--tone, #c9d9f4), 0 0 0 10px var(--ink); }
+.yearbook-card:hover .photo-ring { box-shadow: 0 0 0 8px var(--paper-strong, #fcf7f1), 0 0 0 9.5px var(--ink); }
 .photo-ring .member-photo { width: 100%; height: 100%; }
 
 /* text: centred under the photo, contact buttons in a row beneath */
@@ -47,7 +43,24 @@
 @media (width <= 600px) {
   .yearbook-section .yearbook-grid { gap: 20px 14px; }
   .yearbook-card .photo-area { padding: 20px 12px 6px; }
-  .photo-ring { width: 74%; box-shadow: 0 0 0 5px var(--tone, #c9d9f4), 0 0 0 6px var(--ink); }
+  .photo-ring { width: 74%; box-shadow: 0 0 0 4px var(--paper-strong, #fcf7f1), 0 0 0 5.5px var(--ink); }
   .yearbook-card .card-text { padding: 12px 10px 2px; }
   .yearbook-card .card-socials { padding: 8px 8px 16px; }
 }
+
+/* Sections: Executive Board, Advising Committee, ... (2026-12-08) */
+.team-group + .team-group { margin-top: 72px; }
+.team-group-title {
+  margin: 0 0 28px;
+  text-align: center;
+  font-family: Instrument Serif, serif;
+  font-size: clamp(2rem, 3.4vw, 2.8rem);
+  font-weight: 400;
+  color: var(--ink, #231830);
+}
+/* wrapping rows that centre a short last row (a grid can't) */
+.yearbook-section .yearbook-grid { display: flex; flex-wrap: wrap; justify-content: center; }
+.yearbook-section .yearbook-card { box-sizing: border-box; flex: 0 0 calc((100% - 3 * 32px) / 4); }
+@media (width <= 1024px) { .yearbook-section .yearbook-card { flex-basis: calc((100% - 24px) / 2); } }
+@media (width <= 600px)  { .yearbook-section .yearbook-card { flex-basis: calc((100% - 14px) / 2); } }
+@media (width <= 600px) { .team-group + .team-group { margin-top: 48px; } .team-group-title { margin-bottom: 18px; } }
