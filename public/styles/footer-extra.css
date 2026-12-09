@@ -1,0 +1,32 @@
+/* Footer overrides, loaded on every page after the page styles.
+   2026-12-09: footer bookshelf and the CTA paper plane/clouds always animate.
+   Originally the books ran only while the mouse was over the footer, and the plane and
+   clouds paused while it was. Both sit at the bottom of the page, so "always running"
+   means "running whenever they're on screen". Reduced-motion and phone rules still hide them. */
+@media (prefers-reduced-motion: no-preference) {
+  .site-footer .book_item[data-astro-cid-jo6i4kqk],
+  .cta-plane-wrap[data-astro-cid-6a2uyp33],
+  .cta-cloud-item[data-astro-cid-6a2uyp33] { animation-play-state: running !important; }
+}
+
+/* 2026-12-09: narrow windows keep the footer text and links on the left.
+   Originally, under 1180px everything stacked in one centred column and the bookshelf
+   drew over the Contact links; on phones it became a centred two-column grid. */
+@media (width <= 1180px) {
+  .site-footer .footer-grid[data-astro-cid-jo6i4kqk] { flex-direction: column; align-items: stretch; gap: 40px; }
+  .site-footer .footer-content-left[data-astro-cid-jo6i4kqk] { flex-direction: row; flex-wrap: wrap; align-items: flex-start; gap: 40px 72px; }
+  /* books stand up to 140px above the shelf line, so leave that much room above it */
+  .site-footer .footer-bookshelf-area[data-astro-cid-jo6i4kqk] { justify-content: flex-start; padding-top: 150px; }
+}
+@media (width <= 760px) {
+  .site-footer[data-astro-cid-jo6i4kqk] { text-align: left; }
+  .site-footer .footer-content-left[data-astro-cid-jo6i4kqk] { display: grid; gap: 28px 16px; }
+  .site-footer .footer-brand[data-astro-cid-jo6i4kqk] { justify-content: flex-start; }
+  .site-footer .footer-brand-block[data-astro-cid-jo6i4kqk] p[data-astro-cid-jo6i4kqk] { margin: 0; }
+  .site-footer .footer-column-label[data-astro-cid-jo6i4kqk] { margin-left: 0; margin-right: 0; }
+  .site-footer .footer-link-list[data-astro-cid-jo6i4kqk],
+  .site-footer .footer-contact-list[data-astro-cid-jo6i4kqk] { align-items: flex-start; justify-self: start; }
+  /* keep the 44px tap height, but line the text up with the column headings */
+  .site-footer .footer-link-list[data-astro-cid-jo6i4kqk] a[data-astro-cid-jo6i4kqk],
+  .site-footer .footer-contact-list[data-astro-cid-jo6i4kqk] a[data-astro-cid-jo6i4kqk] { justify-content: flex-start; padding-inline: 0; }
+}
