@@ -30,5 +30,37 @@
   {
     "name": "GO Project",
     "logo": "go-project.svg"
+  },
+  {
+    "name": "Amal Alliance",
+    "logo": "amal-alliance.png"
+  },
+  {
+    "name": "Future Meets Present",
+    "logo": "future-meets-present.png"
+  },
+  {
+    "name": "Junior Achievement of Memphis and the Mid-South",
+    "logo": "junior-achievement.png"
+  },
+  {
+    "name": "Let's Get Ready",
+    "logo": "lets-get-ready.png"
+  },
+  {
+    "name": "\"I Have a Dream\" Foundation",
+    "logo": "i-have-a-dream.png"
+  },
+  {
+    "name": "STEM Kids NYC",
+    "logo": "stem-kids-nyc.png"
+  },
+  {
+    "name": "360° Skills Academy",
+    "logo": "360-skills-academy.png"
+  },
+  {
+    "name": "BEAM (Bridge to Enter Advanced Mathematics)",
+    "logo": "beam.png"
   }
 ]

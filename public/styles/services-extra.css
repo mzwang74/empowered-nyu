@@ -1,0 +1,4 @@
+/* Services page (2026-12-08): six services, so the bottom row matches the top row's columns. */
+.services-cards-grid .services-cards-bottom-row { grid-template-columns: repeat(3, 1fr); }
+@media (width <= 1024px) { .services-cards-grid .services-cards-bottom-row { grid-template-columns: repeat(2, 1fr); } }
+@media (width <= 768px)  { .services-cards-grid .services-cards-bottom-row { grid-template-columns: 1fr; } }
