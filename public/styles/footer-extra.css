@@ -30,3 +30,36 @@
   .site-footer .footer-link-list[data-astro-cid-jo6i4kqk] a[data-astro-cid-jo6i4kqk],
   .site-footer .footer-contact-list[data-astro-cid-jo6i4kqk] a[data-astro-cid-jo6i4kqk] { justify-content: flex-start; padding-inline: 0; }
 }
+
+/* 2026-12-09: animations keep running on phones and touch screens.
+   The original hid the bookshelf, paper plane, clouds and hand-drawn underlines at
+   <= 760px or on any touch device. Reduced motion still turns them all off. */
+@media (prefers-reduced-motion: no-preference) {
+  @media (width <= 760px), (hover: none), (pointer: coarse) {
+    .site-footer .footer-bookshelf-area[data-astro-cid-jo6i4kqk] { display: flex !important; }
+    .site-footer .bookshelf_wrapper[data-astro-cid-jo6i4kqk] { display: block !important; }
+    body .cta-clouds[data-astro-cid-6a2uyp33] { display: block !important; }
+    body .cta-plane-wrap[data-astro-cid-6a2uyp33] { display: block !important; }
+    body .rough-annotation { display: inline !important; }
+  }
+  @media (width <= 760px) {
+    /* shelf under the two link columns, starting near the left edge */
+    .site-footer .footer-bookshelf-area[data-astro-cid-jo6i4kqk] { padding-top: 150px; margin-bottom: 8px; }
+    .site-footer .bookshelf_wrapper[data-astro-cid-jo6i4kqk] { padding-left: 56px; }
+    /* the phone plane sits small in the banner's top-right corner; let it bob there */
+    body main.page-shell .cta-plane-wrap[data-astro-cid-6a2uyp33],
+    body .cta-plane-wrap[data-astro-cid-6a2uyp33] { animation: ctaPlaneBobMobile 6s cubic-bezier(.45,0,.55,1) infinite !important; }
+  }
+}
+@keyframes ctaPlaneBobMobile {
+  0%, 100% { transform: translateY(0) rotate(-8deg); }
+  50%      { transform: translateY(-10px) rotate(-4deg); }
+}
+
+/* 2026-12-09: footer.css had a rule that, on any screen <= 760px or any touch device,
+   forced every animation and transition on the site to 1ms and one play. That rule's
+   animation parts were removed there; the same kill switch now applies only to people
+   who ask for reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+  *, :before, :after { transition-duration: 1ms !important; transition-delay: 0s !important; animation-duration: 1ms !important; animation-iteration-count: 1 !important; animation-delay: 0s !important; }
+}
